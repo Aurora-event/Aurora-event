@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#091321">
+<title>AURORA — Yangi yil olami</title>
+<style>
+:root{--bg:#08111f;--panel:#101e31;--panel2:#14263b;--line:rgba(208,225,245,.12);--text:#edf5ff;--muted:#9eb0c5;--gold:#e6c783;--mint:#58d6ad;--blue:#79baff;--purple:#c5a0ff;--red:#ff8e9b;--shadow:0 18px 50px rgba(0,0,0,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% -10%,rgba(35,103,105,.25),transparent 38%),radial-gradient(ellipse at 100% 5%,rgba(63,86,145,.2),transparent 35%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}button,input{font:inherit}button{cursor:pointer}.app{max-width:1180px;margin:auto;padding:22px 20px 90px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:42px;height:42px;border:1px solid rgba(230,199,131,.5);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-size:22px;background:linear-gradient(145deg,rgba(230,199,131,.16),rgba(88,214,173,.08));box-shadow:0 0 25px rgba(230,199,131,.08)}.brand h1{font-size:16px;letter-spacing:.23em;margin:0}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;margin-top:3px}.top-actions{display:flex;gap:9px;align-items:center}.pill{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:var(--muted);font-size:12px;background:rgba(255,255,255,.03)}.iconbtn{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);width:38px;height:38px;border-radius:12px}.hero{position:relative;overflow:hidden;border:1px solid rgba(230,199,131,.2);border-radius:26px;padding:34px 34px 30px;background:linear-gradient(115deg,rgba(13,37,52,.96),rgba(16,28,50,.93) 55%,rgba(35,47,66,.88));box-shadow:var(--shadow);min-height:260px}.hero:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;right:-65px;top:-170px;background:radial-gradient(circle,rgba(88,214,173,.22),rgba(88,214,173,0) 68%)}.hero:after{content:"✧  ·  ✦     ·       ✧       ·   ✦";position:absolute;right:8%;bottom:30px;color:rgba(230,199,131,.45);font-size:24px;letter-spacing:12px;transform:rotate(-12deg)}.eyebrow{color:var(--gold);font-size:10px;letter-spacing:.24em;text-transform:uppercase}.hero h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(34px,6vw,58px);line-height:1.04;margin:13px 0 12px;max-width:590px}.hero p{color:#b7c8d9;max-width:500px;line-height:1.65;margin:0 0 22px;font-size:14px}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:650;font-size:13px;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(135deg,#e8d29e,#caa65f);color:#172131;box-shadow:0 8px 24px rgba(202,166,95,.17)}.secondary{background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--text)}.hero-note{position:absolute;right:35px;top:38px;text-align:right;color:rgba(231,210,158,.75);font-size:11px;letter-spacing:.18em}.hero-note strong{display:block;font:42px Georgia,serif;color:var(--gold);letter-spacing:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:17px 0 25px}.stat{background:rgba(16,30,49,.8);border:1px solid var(--line);border-radius:17px;padding:16px}.stat .label{font-size:11px;color:var(--muted)}.stat strong{display:block;font-size:25px;margin-top:7px;font-weight:650}.stat em{font-style:normal;color:var(--gold);font-size:11px;margin-left:5px}.layout{display:grid;grid-template-columns:1.55fr .85fr;gap:17px}.panel{background:linear-gradient(145deg,rgba(17,32,51,.94),rgba(12,25,41,.94));border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}.panel h3{font-size:16px;margin:0;font-weight:650}.sub{color:var(--muted);font-size:11px}.tabs{display:flex;gap:6px;overflow:auto;margin:23px 0 16px;padding-bottom:3px}.tab{white-space:nowrap;background:transparent;border:1px solid transparent;color:var(--muted);padding:9px 13px;border-radius:11px;font-size:12px}.tab.active{background:rgba(88,214,173,.1);border-color:rgba(88,214,173,.23);color:#a8f0d6}.page{display:none}.page.active{display:block;animation:fade .25s ease}@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}.box-card{border:1px solid rgba(230,199,131,.2);border-radius:18px;background:radial-gradient(circle at 50% 15%,rgba(230,199,131,.13),transparent 52%),linear-gradient(145deg,#182b3d,#101b2d);padding:24px;text-align:center;max-width:430px;margin:auto}.gift-art{width:128px;height:120px;margin:0 auto 13px;position:relative;display:grid;place-items:center;font-size:76px;filter:drop-shadow(0 10px 22px rgba(230,199,131,.2));animation:float 3.8s ease-in-out infinite}@keyframes float{50%{transform:translateY(-7px)}}.box-card h3{font:26px Georgia,serif;margin:4px 0 7px}.box-card p{color:var(--muted);font-size:12px;line-height:1.55;margin:0 auto 16px;max-width:280px}.box-count{font-size:11px;color:var(--gold);margin-bottom:14px}.inventory{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.item{border:1px solid var(--line);border-radius:15px;padding:12px 8px;text-align:center;background:rgba(255,255,255,.025);min-width:0}.item .emoji{font-size:32px;display:block;margin-bottom:8px}.item strong{display:block;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rarity{display:inline-block;font-size:9px;letter-spacing:.08em;margin-top:6px;text-transform:uppercase}.Common{color:#bdc7d3}.Uncommon{color:var(--mint)}.Rare{color:var(--blue)}.Epic{color:var(--purple)}.Legendary{color:var(--gold)}.Mythic{color:var(--red)}.quest{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.quest:last-child{border:0}.qicon{width:39px;height:39px;flex:0 0 39px;border-radius:12px;background:rgba(88,214,173,.09);display:grid;place-items:center;font-size:18px}.qinfo{flex:1;min-width:0}.qinfo strong{font-size:12px;display:block}.qinfo small{color:var(--muted);font-size:10px}.qreward{color:var(--gold);font-size:11px;white-space:nowrap}.claim{padding:7px 10px;border-radius:9px;border:1px solid rgba(88,214,173,.25);background:rgba(88,214,173,.1);color:#9ae8cc;font-size:10px}.claim:disabled{opacity:.4;cursor:default}.rank-row{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid var(--line)}.rank-row:last-child{border:0}.rank-no{width:25px;color:var(--muted);font-size:12px}.avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#31556a,#26334e);font-size:13px}.rank-name{flex:1;font-size:12px}.rank-name small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.rank-points{font-size:12px;color:var(--gold)}.profile-card{display:flex;align-items:center;gap:15px;padding:17px;border-radius:16px;background:linear-gradient(120deg,rgba(88,214,173,.09),rgba(230,199,131,.07));border:1px solid var(--line);margin-bottom:17px}.profile-avatar{width:55px;height:55px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#1c5d5a,#33476b);font:24px Georgia,serif;color:#e6d5a9}.profile-meta{flex:1}.profile-meta strong{display:block;font-size:16px}.profile-meta small{color:var(--gold);font-size:10px;letter-spacing:.1em}.field{display:flex;flex-direction:column;gap:7px;margin:12px 0}.field label{font-size:11px;color:var(--muted)}.field input{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;background:#0a1726;color:var(--text);outline:none}.field input:focus{border-color:rgba(88,214,173,.6)}.empty{color:var(--muted);text-align:center;padding:35px 10px;font-size:12px}.notice{padding:12px 14px;border-radius:12px;background:rgba(121,186,255,.08);border:1px solid rgba(121,186,255,.18);color:#bcdcff;font-size:11px;line-height:1.55;margin-top:15px}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#e8d29e;color:#182231;padding:11px 16px;border-radius:12px;font-size:12px;font-weight:650;box-shadow:var(--shadow);transition:.25s;z-index:20;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.modal-back{position:fixed;inset:0;background:rgba(2,8,16,.78);display:none;place-items:center;padding:20px;z-index:30;backdrop-filter:blur(8px)}.modal-back.show{display:grid}.modal{width:min(390px,100%);background:linear-gradient(145deg,#1a3045,#0e1b2c);border:1px solid rgba(230,199,131,.3);border-radius:22px;padding:25px;text-align:center;box-shadow:0 25px 90px #0008;animation:pop .3s ease}@keyframes pop{from{transform:scale(.88);opacity:0}to{transform:scale(1);opacity:1}}.modal .big{font-size:75px;margin:10px}.modal h2{font:27px Georgia,serif;margin:8px}.modal p{color:var(--muted);font-size:12px;line-height:1.5}.footer{text-align:center;color:#71849b;font-size:10px;margin-top:30px;letter-spacing:.08em}.snow{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.3;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 80px 110px,#fff,transparent),radial-gradient(2px 2px at 150px 70px,#fff,transparent);background-size:190px 160px;animation:snow 22s linear infinite}@keyframes snow{to{background-position:0 500px}}.app{position:relative;z-index:1}
+@media(max-width:760px){.app{padding:15px 13px 75px}.hero{padding:25px 21px;min-height:270px}.hero-note{right:20px;top:22px;font-size:9px}.hero-note strong{font-size:30px}.hero h2{font-size:39px;max-width:75%}.hero p{font-size:12px;max-width:88%}.stats{grid-template-columns:repeat(2,1fr);gap:9px}.stat{padding:13px}.stat strong{font-size:21px}.layout{grid-template-columns:1fr}.panel{padding:16px}.inventory{grid-template-columns:repeat(3,1fr)}.topbar{margin-bottom:17px}.pill{font-size:10px;padding:7px 9px}}
+@media(max-width:380px){.hero h2{font-size:33px}.hero-note{display:none}.inventory{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="snow"></div>
+<div class="app">
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">✧</div><div><h1>AURORA</h1><small>THE NEW YEAR'S EVE</small></div></div>
+  <div class="top-actions"><span class="pill">❄ 31 DEC · 2026</span><button class="iconbtn" title="Profil" onclick="showPage('profile')">♙</button></div>
+</header>
+
+<section class="hero">
+  <div class="hero-note">A NIGHT OF MAGIC<strong>2027</strong></div>
+  <div class="eyebrow">✦ One night. A thousand memories. ✦</div>
+  <h2>Sehrli tun<br><span style="color:var(--gold);font-style:italic">seni kutmoqda.</span></h2>
+  <p>AURORA olamiga xush kelibsan. Sovg‘alar yig‘, sirli jumboqlarni yech va Yangi yil afsonasining bir qismiga aylan.</p>
+  <div class="hero-buttons"><button class="btn primary" onclick="showPage('box')">🎁 Sovg‘a qutisini ochish</button><button class="btn secondary" onclick="showPage('quests')">Topshiriqlar →</button></div>
+</section>
+
+<section class="stats">
+  <div class="stat"><div class="label">JAMI BALL</div><strong id="points">50</strong><em>✦</em></div>
+  <div class="stat"><div class="label">INVENTAR</div><strong id="itemsCount">0</strong><em>🎁</em></div>
+  <div class="stat"><div class="label">BOX QOLDI</div><strong id="boxes">2</strong><em>📦</em></div>
+  <div class="stat"><div class="label">BAJARILGAN</div><strong id="questsDone">0/5</strong><em>✓</em></div>
+</section>
+
+<nav class="tabs">
+  <button class="tab active" data-page="home" onclick="showPage('home')">✦ Bosh sahifa</button>
+  <button class="tab" data-page="box" onclick="showPage('box')">🎁 Box</button>
+  <button class="tab" data-page="inventory" onclick="showPage('inventory')">✧ Inventar</button>
+  <button class="tab" data-page="quests" onclick="showPage('quests')">❄ Topshiriqlar</button>
+  <button class="tab" data-page="leaderboard" onclick="showPage('leaderboard')">🏆 Reyting</button>
+  <button class="tab" data-page="profile" onclick="showPage('profile')">♙ Profil</button>
+</nav>
+
+<main>
+<section class="page active" id="page-home">
+ <div class="layout">
+  <div class="panel">
+   <div class="panel-head"><h3>✧ Bugungi sarguzasht</h3><span class="sub">AURORA EVENT</span></div>
+   <div style="font:24px Georgia,serif;margin:8px 0">Sehrli kolleksiyangni yarat</div>
+   <p class="sub" style="line-height:1.7">Har bir sovg‘a — bu kichik bir xotira. Boxlarni och, topshiriqlarni bajar va o‘z kolleksiyangni boshqalarnikidan ajratib tur.</p>
+   <div class="notice">✦ <b>Yangi ishtirokchi bonusi:</b> boshlanishida 50 ball va 2 ta bepul box beriladi. Bu demo versiyada natijalar faqat shu qurilmada saqlanadi.</div>
+   <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:17px"><button class="btn primary" onclick="showPage('box')">Boxni ochish</button><button class="btn secondary" onclick="showPage('leaderboard')">Reytingni ko‘rish</button></div>
+  </div>
+  <div class="panel">
+   <div class="panel-head"><h3>🏆 Yetakchilar</h3><span class="sub">TOP 5</span></div>
+   <div id="homeRanks"></div>
+  </div>
+ </div>
+</section>
+
+<section class="page" id="page-box">
+ <div class="panel">
+  <div class="panel-head"><h3>🎁 Sehrli sovg‘a</h3><span class="sub">MYSTERY BOX</span></div>
+  <div class="box-card">
+   <div class="gift-art">🎁</div>
+   <h3>Aurora Mystery Box</h3>
+   <p>Ichida seni qanday sovg‘a kutayotganini hech kim bilmaydi. Omadingni sinab ko‘r!</p>
+   <div class="box-count">QOLGAN BOX: <b id="boxCountText">2</b></div>
+   <button class="btn primary" id="openBtn" onclick="openBox()">✦ Qutini ochish</button>
+   <div class="sub" style="margin-top:12px">Har bir box faqat bir marta ochiladi.</div>
+  </div>
+  <div class="notice">Rarity ehtimollari: Common 50% · Uncommon 25% · Rare 15% · Epic 7% · Legendary 2.5% · Mythic 0.5%. Natija tasodifiy.</div>
+ </div>
+</section>
+
+<section class="page" id="page-inventory">
+ <div class="panel">
+  <div class="panel-head"><h3>✧ Mening kolleksiyam</h3><span class="sub" id="collectionCount">0 TA PREDMET</span></div>
+  <div class="inventory" id="inventoryGrid"></div>
+ </div>
+</section>
+
+<section class="page" id="page-quests">
+ <div class="panel">
+  <div class="panel-head"><h3>❄ Maxsus topshiriqlar</h3><span class="sub">QUESTS</span></div>
+  <div id="questList"></div>
+  <div class="notice">Topshiriq mukofotlari demo rejimida avtomatik beriladi. Haqiqiy eventda admin tasdiqlashi va server tekshiruvi qo‘shiladi.</div>
+ </div>
+</section>
+
+<section class="page" id="page-leaderboard">
+ <div class="panel">
+  <div class="panel-head"><h3>🏆 Aurora reytingi</h3><span class="sub">LIVE LEADERBOARD · DEMO</span></div>
+  <div id="allRanks"></div>
+  <div class="notice">Hozircha reyting namunaviy ishtirokchilar bilan ko‘rsatiladi. Haqiqiy umumiy reyting uchun backend va umumiy database kerak.</div>
+ </div>
+</section>
+
+<section class="page" id="page-profile">
+ <div class="panel">
+  <div class="panel-head"><h3>♙ Mening profilim</h3><span class="sub">ACCOUNT</span></div>
+  <div class="profile-card"><div class="profile-avatar" id="avatarLetter">A</div><div class="profile-meta"><strong id="profileName">Azizbek</strong><small id="profileTitle">✦ WINTER EXPLORER</small></div><span style="color:var(--gold);font-size:20px">✧</span></div>
+  <div class="field"><label>ISHTIROKCHI ISMI</label><input id="nameInput" maxlength="18" placeholder="Ismingizni kiriting"></div>
+  <button class="btn primary" onclick="saveProfile()">Profilni saqlash</button>
+  <div class="notice">Profil nomi faqat ushbu brauzerda saqlanadi. Boshqa qurilmalarda ko‘rinishi uchun keyinchalik Telegram login tizimi ulanadi.</div>
+ </div>
+</section>
+</main>
+<div class="footer">AURORA ✦ THE NEW YEAR'S EVE · MADE FOR MAGIC</div>
+</div>
+
+<div class="modal-back" id="modal" onclick="if(event.target===this)closeModal()">
+ <div class="modal"><div class="eyebrow">✦ YOUR DISCOVERY ✦</div><div class="big" id="modalEmoji">🎁</div><h2 id="modalTitle">Sovg‘a topildi!</h2><div class="rarity" id="modalRarity">RARE</div><p id="modalDesc"></p><button class="btn primary" onclick="closeModal()">Ajoyib!</button></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const defaults={
+ name:"Azizbek",points:50,boxes:2,inventory:[],claimed:[],
+ quests:[
+  {id:"welcome",icon:"✦",name:"AURORA olamiga xush kelibsan",desc:"Event sahifasiga tashrif buyur.",reward:50,done:false},
+  {id:"riddle",icon:"🧩",name:"Birinchi jumboq",desc:"Yilning oxirgi oyi qaysi?",reward:100,done:false,question:true},
+  {id:"collector",icon:"🎁",name:"Kolleksioner",desc:"Birinchi sovg‘a qutingni och.",reward:75,done:false,box:true},
+  {id:"explorer",icon:"❄",name:"Izquvar",desc:"Inventar bo‘limiga kirib chiq.",reward:50,done:false,visit:"inventory"},
+  {id:"profile",icon:"♙",name:"Shaxsiy muhr",desc:"Profilingga ismingni yozib saqla.",reward:50,done:false,profile:true}
+ ]
+};
+let state;
+try{state=JSON.parse(localStorage.getItem("aurora_demo_state"))||structuredClone(defaults)}catch(e){state=JSON.parse(JSON.stringify(defaults))}
+function persist(){localStorage.setItem("aurora_demo_state",JSON.stringify(state));render()}
+function toast(msg){let t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2400)}
+function showPage(page){
+ document.querySelectorAll(".page").forEach(p=>p.classList.toggle("active",p.id==="page-"+page));
+ document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.dataset.page===page));
+ if(page==="inventory") completeQuest("explorer",false);
+ window.scrollTo({top:0,behavior:"smooth"});render();
+}
+const pool=[
+ {name:"Qor parchasi",emoji:"❄️",rarity:"Common",weight:50,desc:"Qishning eng nafis belgisi."},
+ {name:"Yashil qalpoq",emoji:"🎅",rarity:"Uncommon",weight:25,desc:"Bayramona kayfiyat olib keluvchi qalpoq."},
+ {name:"Muz kristali",emoji:"💎",rarity:"Rare",weight:15,desc:"Sovuq tunning noyob xazinasi."},
+ {name:"Sehrli yulduz",emoji:"🌟",rarity:"Epic",weight:7,desc:"AURORA osmonidan tushgan yulduz."},
+ {name:"Oltin qo‘ng‘iroq",emoji:"🔔",rarity:"Legendary",weight:2.5,desc:"Faqat omadli izlovchilarga nasib etadi."},
+ {name:"Aurora toj",emoji:"👑",rarity:"Mythic",weight:.5,desc:"Afsonaviy kolleksiyaning eng noyob xazinasi."}
+];
+function openBox(){
+ if(state.boxes<=0){toast("Box qolmagan. Topshiriqlarni bajarib, qo‘shimcha imkoniyat ol!");showPage("quests");return}
+ state.boxes--;let r=Math.random()*100,acc=0,found=pool[0];
+ for(const p of pool){acc+=p.weight;if(r<acc){found=p;break}}
+ state.inventory.push({...found,uid:Date.now()+Math.random()});
+ document.getElementById("modalEmoji").textContent=found.emoji;
+ document.getElementById("modalTitle").textContent=found.name;
+ document.getElementById("modalRarity").textContent=found.rarity.toUpperCase();
+ document.getElementById("modalRarity").className="rarity "+found.rarity;
+ document.getElementById("modalDesc").textContent=found.desc+" Sovg‘a inventaringga qo‘shildi.";
+ document.getElementById("modal").classList.add("show");
+ completeQuest("collector",false);persist();
+}
+function closeModal(){document.getElementById("modal").classList.remove("show")}
+function completeQuest(id,show=true){
+ let q=state.quests.find(x=>x.id===id);if(!q||q.done)return;
+ q.done=true;state.points+=q.reward;
+ if(show)toast("Topshiriq bajarildi! +"+q.reward+" ball");
+ persist();
+}
+function claimQuest(id){
+ let q=state.quests.find(x=>x.id===id);if(!q||q.done)return;
+ if(q.question){let a=prompt("Savol: Yilning oxirgi oyi qaysi?");if(!a||!["dekabr","december"].includes(a.trim().toLowerCase())){toast("Javob noto‘g‘ri. Yana urinib ko‘r!");return}}
+ if(q.box){if(state.inventory.length===0){toast("Avval kamida bitta box och!");return}}
+ if(q.profile){if(!state.name||state.name==="Azizbek"){toast("Avval profilingga ismingni yozib saqla.");showPage("profile");return}}
+ completeQuest(id);
+}
+function saveProfile(){
+ let v=document.getElementById("nameInput").value.trim();
+ if(!v){toast("Ism kiritilmadi.");return}
+ state.name=v.slice(0,18);completeQuest("profile",false);persist();toast("Profil saqlandi!");
+}
+function render(){
+ document.getElementById("points").textContent=state.points;
+ document.getElementById("itemsCount").textContent=state.inventory.length;
+ document.getElementById("boxes").textContent=state.boxes;
+ document.getElementById("boxCountText").textContent=state.boxes;
+ document.getElementById("questsDone").textContent=state.quests.filter(q=>q.done).length+"/5";
+ document.getElementById("collectionCount").textContent=state.inventory.length+" TA PREDMET";
+ document.getElementById("profileName").textContent=state.name;
+ document.getElementById("avatarLetter").textContent=(state.name||"A").charAt(0).toUpperCase();
+ document.getElementById("nameInput").value=state.name;
+ document.getElementById("inventoryGrid").innerHTML=state.inventory.length?state.inventory.map(x=>`<div class="item"><span class="emoji">${x.emoji}</span><strong>${escapeHTML(x.name)}</strong><span class="rarity ${x.rarity}">${x.rarity}</span></div>`).join(""):'<div class="empty" style="grid-column:1/-1">Hozircha inventaring bo‘sh.<br>Box ochib, kolleksiyangni boshlagin. 🎁</div>';
+ document.getElementById("questList").innerHTML=state.quests.map(q=>`<div class="quest"><div class="qicon">${q.icon}</div><div class="qinfo"><strong>${q.name}</strong><small>${q.desc}</small></div><div class="qreward">+${q.reward}</div><button class="claim" ${q.done?'disabled':''} onclick="claimQuest('${q.id}')">${q.done?'✓ Bajarildi':'Olish'}</button></div>`).join("");
+ const demo=[{name:"Luna",points:690,title:"Star Keeper"},{name:"Diyor",points:540,title:"Frost Walker"},{name:"Mira",points:420,title:"Dream Seeker"},{name:"Samir",points:310,title:"Snow Explorer"}];
+ let rows=[{name:state.name,points:state.points,title:"Winter Explorer",you:true},...demo].sort((a,b)=>b.points-a.points);
+ const markup=rows.map((p,i)=>`<div class="rank-row"><div class="rank-no">${i+1}</div><div class="avatar">${escapeHTML(p.name.charAt(0).toUpperCase())}</div><div class="rank-name">${escapeHTML(p.name)} ${p.you?'<span style="color:var(--mint)">(Siz)</span>':''}<small>${p.title}</small></div><div class="rank-points">${p.points} ✦</div></div>`).join("");
+ document.getElementById("homeRanks").innerHTML=rows.slice(0,5).map((p,i)=>`<div class="rank-row"><div class="rank-no">${i+1}</div><div class="avatar">${escapeHTML(p.name.charAt(0).toUpperCase())}</div><div class="rank-name">${escapeHTML(p.name)} ${p.you?'<span style="color:var(--mint)">(Siz)</span>':''}</div><div class="rank-points">${p.points} ✦</div></div>`).join("");
+ document.getElementById("allRanks").innerHTML=markup;
+}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+render();
+</script>
+</body>
+</html>
